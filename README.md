@@ -1,4 +1,8 @@
-## Hi there 👋
+# Rebel of the Deep
+
+**Concept Teaser | Original Animated Adventure**
+
+When humans threaten his underwater home, a small fish named Ugo discovers a secret that could change the fate of marine life.
 
 <!--
 **AslCreation/AslCreation** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
