@@ -15,3 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 https://youtu.be/5rQSI37anIw?si=5LbggN2nWk337Ugb
+
+Rebel of the Deep is an original animated adventure in development. I created this concept teaser to share my vision for the story, and I’m looking for an animation studio or producer to help bring it to life. The full synopsis is available upon request. I’m open to offers to purchase the synopsis and to discussions about developing the project for production.
+
+**Business inquiries:** asl.creation.asl@gmail.com
